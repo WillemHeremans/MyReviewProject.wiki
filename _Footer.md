@@ -1,7 +1,3 @@
 Contributors:
 
-* **Mathieu** - [GitHub account](https://github.com/matherbs)
-* **Michaël** - [GitHub account](https://github.com/michaelbavier)
-* **Mourad** - [GitHub account](https://github.com/Mourad-seven)
-* **Willem** - [GitHub account](https://github.com/WillemHeremans)
-* **Vadim** - [GitHub account](https://github.com/Va2)
+[Mathieu](https://github.com/matherbs), [Michaël](https://github.com/michaelbavier), [Mourad](https://github.com/Mourad-seven), [Willem](https://github.com/WillemHeremans), [Vadim](https://github.com/Va2)
