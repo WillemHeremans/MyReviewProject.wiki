@@ -1,2 +1,3 @@
 * [nodeJS](https://www.w3schools.com/nodejs/default.asp)
+* [NPM password_hash : a Node version of php's password_hash](https://www.npmjs.com/package/password_hash)
 * ...
